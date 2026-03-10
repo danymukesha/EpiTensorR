@@ -1,0 +1,31 @@
+Package: EpiTensorR
+Title: Tensor-Based Inference of Chromatin Interactions from Epigenomic Data
+Version: 0.0.0.9000
+Authors@R: 
+    person("Dany", "Mukesha", , "danymukesha@gmail.com", 
+            role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0001-9514-751X"))
+Description: Implements tensor decomposition-based reconstruction of chromatin 
+    interactions from binned epigenomic signals using CP-ALS factorization.
+    inspired: https://www.nature.com/articles/ncomms10812
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Config/testthat/edition: 3
+LinkingTo: Rcpp, RcppArmadillo
+Imports:
+    GenomicRanges,
+    SummarizedExperiment,
+    Matrix,
+    DelayedArray,
+    HDF5Array,
+    rtracklayer,
+    BiocParallel,
+    Rcpp,
+    ggplot2
+Suggests:
+    testthat,
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
